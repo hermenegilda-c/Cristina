@@ -3,3 +3,4 @@ Diga ola para mmeu pequeno amigo .
 Meu primeiro projeto.
 
 (Exterminandora do futuro2)
+Estou a aprender git clone e git pull no Mac
