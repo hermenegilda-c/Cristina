@@ -1,0 +1,7 @@
+Git é um sistema de controlo de versões.
+GitHub é uma plataforma de hospedagem de repositórios Git.
+git clone cpoia umrepositório.
+git add prepara alterações.
+git commit guarda alterações localmente.
+git push envia alterações para GitHub.
+git pull recebe e integra atualizações do GitHub. 
