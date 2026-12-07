@@ -1,3 +1,4 @@
+x
 Git é um sistema de controlo de versões.
 GitHub é uma plataforma de hospedagem de repositórios Git.
 git clone cpoia umrepositório.
