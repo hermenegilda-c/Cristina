@@ -6,3 +6,6 @@ git add prepara alterações.
 git commit guarda alterações localmente.
 git push envia alterações para GitHub.
 git pull recebe e integra atualizações do GitHub. 
+
+Estou a praticar o comando git diff.
+
